@@ -20,7 +20,7 @@ CORS-open endpoint to fetch against. Live at https://mock-fh5.vercel.app
 | `pnpm format` | prettier write (this is also what `pnpm build` runs) |
 | `pnpm spell` | cspell over `./**/*.js` |
 | `pnpm sample` | dump the parsed CSV to stdout — a scratch script for eyeballing the data |
-| `pnpm release` | bump patch + commit/tag/push, then format, test, deploy to prod |
+| `pnpm release` | prettier check + test, then bump patch + commit/tag/push; the push to `main` auto-deploys to prod |
 
 Run `pnpm format && pnpm test && pnpm spell` before considering a change done.
 
